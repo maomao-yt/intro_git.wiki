@@ -16,6 +16,13 @@ git bash から対象のフォルダに移動し下記のコードを実行
 
 `git commit .`
 
+**vimの使い方**
+
+* i 編集モード
+* esc 編集モードを抜ける
+* :wq 保存して終了
+* :q! 保存しないで終了
+
 **リモートリポジトリの情報を追加**
 
 `git remote add origin https://github.com//awesome.git`

@@ -23,6 +23,10 @@ git bash から対象のフォルダに移動し下記のコードを実行
 * :wq 保存して終了
 * :q! 保存しないで終了
 
+**直前にコミットしたメッセージを変更する**
+
+`git commit --amend`
+
 **リモートリポジトリの情報を追加**
 
 `git remote add origin https://github.com//awesome.git`

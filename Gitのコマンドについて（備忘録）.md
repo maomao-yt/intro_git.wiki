@@ -37,6 +37,10 @@ git bash から対象のフォルダに移動し下記のコードを実行
 
 `git commit --amend`
 
+**差分を表示する**
+
+`git diff`
+
 **リモートリポジトリの情報を追加**
 
 `git remote add origin https://github.com//awesome.git`

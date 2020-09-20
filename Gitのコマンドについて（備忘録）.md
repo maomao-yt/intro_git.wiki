@@ -49,6 +49,10 @@ git bash から対象のフォルダに移動し下記のコードを実行
 
 `git diff HEAD`
 
+**ワーキングディレクトリのファイルを前の状態に戻す**
+
+`git checkout file_name.txt`
+
 **リモートリポジトリの情報を追加**
 
 `git remote add origin https://github.com//awesome.git`

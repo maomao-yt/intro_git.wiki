@@ -59,8 +59,7 @@ git bash から対象のフォルダに移動し下記のコードを実行
 
 1個前のコミットが実行される。（ステージングエリアも反映される）
 
-`git checkout file_name.txt`
-
+`git revert HEAD`
 
 **リモートリポジトリの情報を追加**
 
